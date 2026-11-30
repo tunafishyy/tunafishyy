@@ -1,17 +1,3 @@
-![1000028870](https://github.com/user-attachments/assets/52816a73-b732-4e48-b47a-a7c65998fcf2)
-![](https://github.com/user-attachments/assets/dd980e92-ac2c-4878-840e-f306e25ff397) 
-
-![](https://github.com/user-attachments/assets/ef2209ef-6678-4344-be58-9e61697dc17e) 
-
-![](https://github.com/user-attachments/assets/dddf373f-7307-47a2-85f6-f81d05197a3e) “ ah, this song is for losers
-crushed by the reality of '22'. ”
-blackjack , megurine luka .
-
-hi hi im dino!! please feel free to int with me IF i don't have "dni" (such as dniuf, dniuid, etc) in my name. i rarely interact first because im a shy loser but im trying not to be rude, promise!
-
-i love megurine luka shes amazing mwah
+i'll probably do this someday im tired bleehh
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31iulsfxh7vfykxt2gvp4j3kulr4&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff9ed0&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
-![](https://github.com/user-attachments/assets/83b34a2c-f8fb-4848-b186-2d4f3964514e) 
-![](https://github.com/user-attachments/assets/2983a8ee-2e28-4424-8ef5-ba516c5c037b) 
