@@ -1,5 +1,7 @@
 i'll probably do this someday when im NOT drowning in school work
 
+↓ cutie
+
 <img width="112" height="112" alt="pjsekai-project-sekai" src="https://github.com/user-attachments/assets/9f65f6a7-76d2-40e3-972b-877136f9adf6" />
 
 ---
