@@ -1,4 +1,4 @@
-i'll probably do this someday when im NOT drowning in school work
+hi hello im that one girl who loves megurine luka
 
 ↓ cutie
 
